@@ -15,5 +15,5 @@
 ---
 **Contributor Type:**
 - [ ] Human Developer
-- [ ] Jules AI Agent
+- [ ] AGY AI Agent
 
